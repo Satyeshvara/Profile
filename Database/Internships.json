@@ -1,0 +1,12 @@
+[
+  {
+    "role": "Cyber Security Intern",
+    "company": "CyberSafe India",
+    "duration": "June 2023 - Aug 2023",
+    "description": [
+      "Conducted penetration testing on internal web applications.",
+      "Generated reports on OWASP Top 10 vulnerabilities.",
+      "Implemented SSL/TLS configurations for test servers."
+    ]
+  }
+]

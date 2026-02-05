@@ -1,0 +1,15 @@
+.internship-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.internship-card h3 {
+  margin-bottom: 5px;
+}
+
+.internship-card .company {
+  font-style: italic;
+  color: #666;
+}

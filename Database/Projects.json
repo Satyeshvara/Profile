@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Secure Portfolio Website",
+    "description": "A responsive single-page application built with Vanilla JS and JSON-based data management. Implements component-based architecture.",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
+    "link": "#"
+  },
+  {
+    "title": "Network Packet Sniffer",
+    "description": "A Python-based tool to analyze network traffic and detect suspicious packets in real-time.",
+    "technologies": ["Python", "Scapy", "Wireshark"],
+    "link": "#"
+  }
+]

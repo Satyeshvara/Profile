@@ -1,0 +1,20 @@
+{
+  "name": "Satish Kumar Singh",
+  "title": "Cyber Security Enthusiast | Full Stack Developer",
+  "summary": "Passionate Computer Science graduate specializing in Cyber Security. Experienced in building secure web applications and analyzing system vulnerabilities. Dedicated to writing clean, efficient, and secure code.",
+  "profileImage": "assets/profile-placeholder.png",
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/your-profile"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/your-username"
+    },
+    {
+      "platform": "Email",
+      "url": "mailto:email@example.com"
+    }
+  ]
+}

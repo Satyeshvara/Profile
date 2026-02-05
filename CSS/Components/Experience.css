@@ -1,0 +1,25 @@
+.experience-card {
+  border-left: 4px solid #1e3a8a; /* Blue Accent */
+  background: #f9fafb;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 0 8px 8px 0;
+}
+
+.experience-card h3 {
+  font-size: 1.25rem;
+  color: #111;
+}
+
+.experience-card .role {
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.experience-card ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #444;
+}

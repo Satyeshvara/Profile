@@ -1,0 +1,33 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive Grid */
+  gap: 20px;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #555;
+  flex-grow: 1; /* Pushes links to bottom */
+  margin-bottom: 15px;
+}
+
+.project-links a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight: bold;
+  margin-right: 15px;
+  font-size: 0.9rem;
+}

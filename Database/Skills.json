@@ -1,0 +1,6 @@
+{
+  "Languages": ["C++", "Python", "JavaScript", "SQL", "Java"],
+  "Web Technologies": ["HTML5", "CSS3", "React.js", "Node.js"],
+  "Cyber Security": ["Network Security", "Penetration Testing", "Cryptography", "Wireshark"],
+  "Tools": ["Git", "GitHub", "VS Code", "Burp Suite"]
+}

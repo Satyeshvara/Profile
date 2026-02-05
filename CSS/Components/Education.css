@@ -1,0 +1,31 @@
+.education-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.education-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.education-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.education-card .institution {
+  font-weight: 600;
+  color: #555;
+}
+
+.education-card .meta {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 5px;
+}
