@@ -1,25 +1,52 @@
 .experience-card {
-  border-left: 4px solid #1e3a8a; /* Blue Accent */
-  background: #f9fafb;
-  padding: 20px;
-  margin-bottom: 25px;
-  border-radius: 0 8px 8px 0;
+  /* Box Model */
+  border-left: 4px solid #0078D4; /* Using the primary Microsoft accent color for emphasis */
+  margin-bottom: 28px;
+  padding: 20px 24px;
+
+  /* Visual */
+  background: #FFFFFF; /* A clean white background for the card */
+  border-radius: 0 4px 4px 0; /* Rounded corners on the right side */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06); /* A subtle shadow for depth */
 }
 
 .experience-card h3 {
-  font-size: 1.25rem;
-  color: #111;
+  /* Typography */
+  font-size: 1.2rem; /* 19.2px */
+  font-weight: 600;
+  color: #1A1A1A;
 }
 
 .experience-card .role {
-  font-weight: bold;
-  color: #1e3a8a;
-  margin-bottom: 10px;
+  /* Box Model */
   display: block;
+  margin: 4px 0 10px 0;
+
+  /* Typography */
+  font-weight: 600;
+  font-size: 1rem; /* 16px */
+  color: #005A9E; /* A darker shade of the accent blue for the role title */
+}
+
+.experience-card .duration { /* A new class for the duration paragraph */
+    /* Box Model */
+    margin-bottom: 15px;
+
+    /* Typography */
+    font-size: 0.9rem; /* 14.4px */
+    color: #606060;
 }
 
 .experience-card ul {
+  /* Box Model */
+  padding-left: 20px; /* Standard indentation for lists */
+
+  /* Typography */
+  color: #404040;
   list-style-type: disc;
-  margin-left: 20px;
-  color: #444;
+}
+
+.experience-card ul li {
+    /* Box Model */
+    margin-bottom: 8px; /* Spacing between list items */
 }

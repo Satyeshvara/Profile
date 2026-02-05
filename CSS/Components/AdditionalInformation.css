@@ -1,24 +1,52 @@
 .info-list {
+  /* Box Model */
   list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  
+  /* Visual */
+  background-color: #FFFFFF;
+  border: 1px solid #E1E1E1;
+  border-radius: 4px;
+  overflow: hidden; /* Ensures child hover effects don't spill over corners */
 }
 
 .info-item {
-  padding: 10px 0;
-  border-bottom: 1px solid #f0f0f0;
+  /* Layout (Flexbox / Grid) */
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+
+  /* Box Model */
+  padding: 16px 24px;
+  border-bottom: 1px solid #F0F0F0;
+
+  /* Effects & Animation */
+  transition: background-color 0.15s ease;
 }
 
 .info-item:last-child {
   border-bottom: none;
 }
 
+.info-item:hover {
+  /* Visual - Subtle hover effect similar to Windows lists */
+  background-color: #F9F9F9;
+}
+
 .info-label {
-  font-weight: bold;
-  width: 150px;
+  /* Box Model */
+  width: 180px; /* Fixed width for alignment */
   flex-shrink: 0;
+
+  /* Typography */
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1A1A1A;
 }
 
 .info-value {
-  color: #333;
+  /* Typography */
+  font-size: 0.95rem;
+  color: #404040;
+  line-height: 1.5;
 }

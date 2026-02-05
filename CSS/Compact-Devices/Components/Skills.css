@@ -1,0 +1,37 @@
+/* Skills Section - Compact Devices Styles */
+
+@media screen and (max-width: 768px) {
+  .skills-category {
+    /* Reducing vertical margin to make the section more compact */
+    margin-bottom: 25px;
+  }
+
+  .skills-category h3 {
+    /* Scaling down category headers */
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+  }
+
+  .skills-list {
+    /* Reducing gap to fit more badges in a row if possible */
+    gap: 8px;
+  }
+
+  .skill-badge {
+    /* Adjusting padding for a balanced look on small screens */
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    
+    /* Disabling hover elevation for mobile/touch */
+    transform: none !important;
+  }
+
+  .skill-badge:hover {
+    /* Simplifying hover to just a color change, no shadow or lift */
+    transform: none !important;
+    box-shadow: none !important;
+    background-color: #0078D4;
+    color: #FFFFFF;
+  }
+}

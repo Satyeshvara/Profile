@@ -1,25 +1,60 @@
 .skills-category {
-  margin-bottom: 30px;
+  /* Box Model */
+  margin-bottom: 35px;
+  padding: 10px 0;
 }
 
 .skills-category h3 {
-  margin-bottom: 15px;
-  border-bottom: 2px solid #eee;
-  padding-bottom: 5px;
+  /* Box Model */
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+
+  /* Typography */
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase; /* For a more structured, categoric look */
+  
+  /* Visual */
+  color: #333333;
+  border-bottom: 2px solid #0078D4; /* Accent color indicator */
   display: inline-block;
 }
 
 .skills-list {
+  /* Layout (Flexbox / Grid) */
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
 }
 
 .skill-badge {
-  background-color: #e0f2fe; /* Light Blue Background */
-  color: #0c4a6e;
+  /* Box Model */
   padding: 8px 16px;
-  border-radius: 20px; /* Pill shape */
+  border-radius: 2px; /* Rectangular with very slight roundness (Classic Metro/Fluent UI) */
+  border: 1px solid #E1E1E1;
+
+  /* Typography */
   font-size: 0.9rem;
   font-weight: 500;
+  
+  /* Visual */
+  background-color: #FFFFFF;
+  color: #404040;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+
+  /* Effects & Animation */
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.skill-badge:hover {
+  /* Visual */
+  background-color: #0078D4;
+  color: #FFFFFF;
+  border-color: #0078D4;
+  
+  /* Effects & Animation */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 120, 212, 0.2);
 }

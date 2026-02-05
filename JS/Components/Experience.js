@@ -5,7 +5,7 @@ export function renderExperience(data) {
         <div class="experience-card">
             <h3>${exp.company}</h3>
             <span class="role">${exp.role}</span>
-            <p style="font-size: 0.9rem; color: #666; margin-bottom: 10px;">${exp.duration}</p>
+            <p class="duration">${exp.duration}</p>
             <ul>
                 ${exp.description.map(point => `<li>${point}</li>`).join('')}
             </ul>

@@ -1,15 +1,64 @@
 .internship-card {
-  border: 1px solid #eee;
-  padding: 20px;
+  /* Box Model */
+  border: 1px solid #E1E1E1; /* A very light border for definition */
+  border-radius: 6px;
+  padding: 24px;
   margin-bottom: 20px;
-  border-radius: 8px;
+
+  /* Visual */
+  background-color: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+
+  /* Effects & Animation */
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.internship-card:hover {
+  /* Effects & Animation */
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
 .internship-card h3 {
-  margin-bottom: 5px;
+  /* Box Model */
+  margin-bottom: 4px;
+
+  /* Typography */
+  font-size: 1.15rem; /* 18px */
+  font-weight: 600;
+  color: #202020;
 }
 
 .internship-card .company {
-  font-style: italic;
-  color: #666;
+  /* Box Model */
+  margin-bottom: 8px;
+
+  /* Typography */
+  font-style: normal; /* Removing italics for a more standard look */
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  color: #404040;
+}
+
+.internship-card .duration { /* A new class for the duration paragraph */
+    /* Box Model */
+    margin-bottom: 15px;
+
+    /* Typography */
+    font-size: 0.9rem; /* 14.4px */
+    color: #606060;
+}
+
+.internship-card ul {
+  /* Box Model */
+  padding-left: 20px;
+
+  /* Typography */
+  color: #404040;
+  list-style-type: disc;
+}
+
+.internship-card ul li {
+    /* Box Model */
+    margin-bottom: 8px;
 }

@@ -1,33 +1,62 @@
 #introduction {
-  text-align: center;
-  padding: 40px 0;
+  /* Box Model */
+  padding: 40px 0; /* Increased padding for better vertical spacing */
+
+  /* Typography */
+  text-align: left; /* Align text to the left for a more professional look */
 }
 
 #introduction h1 {
-  font-size: 2.5rem;
-  margin-bottom: 10px;
-  color: #222;
+  /* Box Model */
+  margin-bottom: 8px;
+
+  /* Typography */
+  font-size: 48px;
+  font-weight: 600; /* Bolder font-weight for strong visual hierarchy */
+
+  /* Visual */
+  color: #1A1A1A;
 }
 
-#introduction p {
-  font-size: 1.1rem;
-  color: #555;
-  max-width: 600px;
-  margin: 0 auto 20px auto;
+#introduction .title-text { /* A new class for the title/role paragraph */
+  /* Box Model */
+  margin-bottom: 20px;
+
+  /* Typography */
+  font-size: 18px;
+  font-weight: 500;
+  
+  /* Visual */
+  color: #333;
 }
 
-/* Profile Image container (Future proofing) */
-.profile-img-container {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  overflow: hidden;
-  margin: 0 auto 20px auto;
-  border: 4px solid #f0f0f0;
+#introduction .summary-text { /* A new class for the main summary paragraph */
+  /* Box Model */
+  max-width: 750px; /* Constrain line length for readability */
+  margin-bottom: 30px;
+
+  /* Typography */
+  font-size: 16px;
+  line-height: 1.7; /* Increased line-height for better readability */
+
+  /* Visual */
+  color: #606060;
 }
 
-.profile-img-container img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.social-links a {
+    /* Typography */
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    
+    /* Visual */
+    color: #0078D4; /* Using the primary accent color */
+
+    /* Effects & Animation */
+    transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+    color: #005A9E; /* A darker shade of blue for hover */
 }

@@ -1,0 +1,55 @@
+@import url('Components/Introduction.css');
+@import url('Components/Education.css');
+@import url('Components/Experience.css');
+@import url('Components/Internships.css');
+@import url('Components/Projects.css');
+@import url('Components/Skills.css');
+@import url('Components/AdditionalInformation.css');
+
+/* Responsive Layout Adjustments for Compact Devices (Mobile/Tablets) */
+
+@media screen and (max-width: 768px) {
+  
+  body {
+    /* Slightly smaller font for mobile but maintaining readability */
+    font-size: 15px; 
+  }
+
+  header {
+    /* Reducing shadow for a flatter mobile look */
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  }
+
+  nav {
+    /* Enabling horizontal scroll for navigation if links are too many */
+    /* This is very common in Windows 10 Mobile/Metro design */
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-bottom: 1px solid #E5E5E5;
+  }
+
+  .nav-menu {
+    /* Ensure the menu doesn't wrap but stays in a line for scrolling */
+    justify-content: flex-start;
+    padding: 0 10px;
+    width: max-content; 
+  }
+
+  .nav-link {
+    /* Adjusting padding for touch-friendly targets */
+    padding: 14px 16px;
+    font-size: 14px;
+    white-space: nowrap; /* Prevents text from breaking into two lines */
+  }
+
+  main {
+    /* Reducing margins for small screens to use full width */
+    margin: 15px auto;
+    padding: 0 15px;
+  }
+
+  /* Typography Adjustments */
+  h1 { font-size: 32px !important; }
+  h2 { font-size: 24px !important; }
+  h3 { font-size: 18px !important; }
+}

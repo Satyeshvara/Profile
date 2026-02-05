@@ -1,0 +1,43 @@
+/* Introduction Responsive Styles */
+
+@media screen and (max-width: 768px) {
+  #introduction {
+    /* Reducing vertical padding for mobile */
+    padding: 20px 0;
+    text-align: left;
+  }
+
+  #introduction h1 {
+    /* Smaller font size to prevent overlapping or overflow */
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  #introduction .title-text {
+    /* Slightly smaller role text */
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  #introduction .summary-text {
+    /* Using full width on mobile instead of constrained width */
+    max-width: 100%;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+
+  .social-links {
+    /* Ensuring links wrap if they are too long */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Better spacing for touch interaction */
+  }
+
+  .social-links a {
+    margin-right: 0; /* Controlled by gap now */
+    font-size: 14px;
+    padding: 5px 0; /* Increasing tap area */
+  }
+}

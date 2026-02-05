@@ -5,9 +5,8 @@ export function renderProjects(data) {
         <div class="project-card">
             <h3>${project.title}</h3>
             <p>${project.description}</p>
-            <div style="margin: 15px 0;">
-                <!-- Join technologies with a bullet point or comma -->
-                <small style="color: #666;"><strong>Tech Stack:</strong> ${project.technologies.join(', ')}</small>
+            <div class="tech-stack">
+                <strong>Tech Stack:</strong> ${project.technologies.join(', ')}
             </div>
             <div class="project-links">
                 <a href="${project.link}" target="_blank">View Project &rarr;</a>
@@ -15,6 +14,5 @@ export function renderProjects(data) {
         </div>
     `).join('');
 
-    // Wrapping in the grid container defined in CSS
     return `<div class="projects-grid">${projectsHTML}</div>`;
 }

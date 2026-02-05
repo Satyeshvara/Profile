@@ -1,31 +1,49 @@
 .education-card {
-  background: #fff;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 20px;
+  /* Box Model */
+  border: 1px solid #E1E1E1; /* A very light border for structure, but shadow provides depth */
+  border-radius: 6px; /* Slightly reduced border-radius for a sharper look */
   margin-bottom: 20px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-  transition: transform 0.2s;
+  padding: 24px;
+
+  /* Visual */
+  background: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04); /* Subtle shadow for a slight lift */
+
+  /* Effects & Animation */
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
 }
 
 .education-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  /* Effects & Animation */
+  transform: translateY(-4px); /* A more noticeable lift on hover */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Deeper shadow to enhance the sense of depth */
 }
 
 .education-card h3 {
-  font-size: 1.2rem;
-  margin-bottom: 5px;
-  color: #333;
+  /* Box Model */
+  margin-bottom: 4px;
+
+  /* Typography */
+  font-size: 1.15rem; /* 18px */
+  font-weight: 600;
+  color: #202020;
 }
 
 .education-card .institution {
-  font-weight: 600;
-  color: #555;
+  /* Box Model */
+  margin-bottom: 8px;
+  
+  /* Typography */
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  color: #404040;
 }
 
 .education-card .meta {
-  font-size: 0.9rem;
-  color: #777;
+  /* Box Model */
   margin-top: 5px;
+
+  /* Typography */
+  font-size: 0.9rem; /* 14.4px */
+  color: #707070; /* Softer text color for metadata */
 }

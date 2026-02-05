@@ -1,0 +1,36 @@
+/* Additional Information Section - Compact Devices Styles */
+
+@media screen and (max-width: 768px) {
+  .info-list {
+    /* Reducing external margin and border-radius for a flatter mobile look */
+    margin-top: 15px;
+    border-radius: 2px;
+  }
+
+  .info-item {
+    /* Switching from horizontal layout to vertical stacking */
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 16px; /* Slightly tighter padding */
+  }
+
+  .info-item:hover {
+    /* Disabling hover color for touch devices to keep it clean */
+    background-color: transparent;
+  }
+
+  .info-label {
+    /* Removing the fixed width so it can take full width on mobile */
+    width: 100%;
+    margin-bottom: 4px;
+    font-size: 0.85rem; /* Slightly smaller label */
+    color: #606060; /* Softer color for the label in stacked mode */
+  }
+
+  .info-value {
+    /* Ensuring value text stands out under the label */
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #1A1A1A;
+  }
+}

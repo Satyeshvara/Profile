@@ -1,0 +1,49 @@
+/* Projects Section - Compact Devices Styles */
+
+@media screen and (max-width: 768px) {
+  .projects-grid {
+    /* Switching from multiple columns to a single vertical column */
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    /* Adjusting padding for mobile */
+    padding: 20px;
+    
+    /* Disabling transform lift for touch interaction */
+    transform: none !important;
+  }
+
+  .project-card:hover {
+    /* Static shadow on tap instead of movement */
+    transform: none !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+
+  .project-card h3 {
+    /* Responsive title size */
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+  }
+
+  .project-card p {
+    /* Balanced line height for mobile reading */
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+
+  .tech-stack {
+    /* Ensuring tech labels wrap properly on very small screens */
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+  }
+
+  .project-links a {
+    /* Making links more prominent for tapping */
+    font-size: 0.95rem;
+    padding: 5px 0;
+    display: inline-block;
+  }
+}
